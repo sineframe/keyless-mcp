@@ -1,0 +1,47 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://hn.algolia.com/api/v1/search?attributesToHighlight=%5B%5D&attributesToRetrieve=objectID%2Ctitle%2Cstory_title%2Curl%2Cauthor%2Cpoints%2Cnum_comments%2Ccreated_at%2Cstory_id%2Ccomment_text&hitsPerPage=1&query=&tags=front_page",
+    "body": null
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json",
+    "body_format": "json",
+    "body": {
+      "exhaustive": {
+        "nbHits": true,
+        "typo": true
+      },
+      "exhaustiveNbHits": true,
+      "exhaustiveTypo": true,
+      "hits": [
+        {
+          "author": "DeepLogin",
+          "created_at": "2026-11-28T11:51:27Z",
+          "num_comments": 475,
+          "objectID": "50676723",
+          "points": 1267,
+          "story_id": 50676723,
+          "title": "Audible removes download option for purchased audiobooks",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+        }
+      ],
+      "hitsPerPage": 1,
+      "nbHits": 31,
+      "nbPages": 31,
+      "page": 0,
+      "params": "attributesToHighlight=%5B%5D&attributesToRetrieve=objectID%2Ctitle%2Cstory_title%2Curl%2Cauthor%2Cpoints%2Cnum_comments%2Ccreated_at%2Cstory_id%2Ccomment_text&hitsPerPage=1&tags=front_page&advancedSyntax=true&analyticsTags=backend",
+      "processingTimeMS": 1,
+      "processingTimingsMS": {
+        "_request": {
+          "queue": 338,
+          "roundTrip": 19
+        },
+        "total": 1
+      },
+      "query": "",
+      "serverTimeMS": 340
+    }
+  }
+}

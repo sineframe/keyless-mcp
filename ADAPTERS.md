@@ -6,7 +6,7 @@ Every adapter wraps a free public API that needs no key. Enable a group of them 
 `--toolsets` (or `KEYLESS_MCP_TOOLSETS`); the default is all. To add one, see
 [docs/adapter-contract.md](docs/adapter-contract.md).
 
-**14 adapters, 29 tools.**
+**15 adapters, 31 tools.**
 
 ## science
 
@@ -46,6 +46,7 @@ News and community feeds.
 | Adapter | Tools | API docs | Author | Agent pass rate (codex) |
 |---|---|---|---|---|
 | **Hacker News** (`hackernews`)<br>Read the current top stories on Hacker News and fetch any story, comment, job or poll by id (official Firebase API). | `hackernews_top_stories`<br>`hackernews_get_item` | [docs](https://github.com/HackerNews/API) | [sineframe](https://github.com/sineframe) | 1/1 |
+| **Hacker News Algolia** (`hn_algolia`)<br>Search Hacker News stories and comments by relevance or date, or read front-page stories, through Algolia. | `hn_algolia_search`<br>`hn_algolia_front_page` | [docs](https://hn.algolia.com/api) | [abhinavrastogi2627](https://github.com/abhinavrastogi2627) | - |
 
 ## finance
 
