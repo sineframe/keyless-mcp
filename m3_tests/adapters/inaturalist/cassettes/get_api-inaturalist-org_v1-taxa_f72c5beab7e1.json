@@ -1,0 +1,325 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.inaturalist.org/v1/taxa?per_page=5&q=Danaus+plexippus",
+    "body": null
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json",
+    "body_format": "json",
+    "body": {
+      "page": 1,
+      "per_page": 5,
+      "results": [
+        {
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47922,
+            61244,
+            134169,
+            522900,
+            48663,
+            48662
+          ],
+          "ancestry": "48460/1/47120/372739/47158/184884/47157/47224/47922/61244/134169/522900/48663",
+          "atlas_id": 1231,
+          "complete_species_count": null,
+          "conservation_status": {
+            "authority": "NatureServe",
+            "geoprivacy": "open",
+            "id": 298224,
+            "iucn": 20,
+            "place_id": null,
+            "source_id": null,
+            "status": "g4",
+            "status_name": "apparently secure",
+            "user_id": 2001523
+          },
+          "current_synonymous_taxon_ids": null,
+          "default_photo": {
+            "attribution": "(c) Alejandro Lopez, some rights reserved (CC BY-NC-SA), uploaded by Alejandro Lopez",
+            "attribution_name": "Alejandro Lopez",
+            "flags": [],
+            "id": 227923335,
+            "license_code": "cc-by-nc-sa",
+            "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227923335/medium.jpeg",
+            "original_dimensions": {
+              "height": 902,
+              "width": 1654
+            },
+            "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227923335/square.jpeg",
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227923335/square.jpeg"
+          },
+          "extinct": false,
+          "flag_counts": {
+            "resolved": 17,
+            "unresolved": 0
+          },
+          "iconic_taxon_id": 47158,
+          "iconic_taxon_name": "Insecta",
+          "id": 48662,
+          "is_active": true,
+          "matched_term": "Danaus plexippus",
+          "name": "Danaus plexippus",
+          "observations_count": 572410,
+          "parent_id": 48663,
+          "preferred_common_name": "Monarch",
+          "provisional": false,
+          "rank": "species",
+          "rank_level": 10,
+          "taxon_changes_count": 1,
+          "taxon_schemes_count": 6,
+          "wikipedia_url": "http://en.wikipedia.org/wiki/Monarch_butterfly"
+        },
+        {
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47922,
+            61244,
+            134169,
+            522900,
+            48663,
+            48662,
+            235550
+          ],
+          "ancestry": "48460/1/47120/372739/47158/184884/47157/47224/47922/61244/134169/522900/48663/48662",
+          "atlas_id": 142966,
+          "complete_species_count": null,
+          "conservation_status": {
+            "authority": "IUCN Red List",
+            "geoprivacy": "open",
+            "id": 266546,
+            "iucn": 30,
+            "place_id": null,
+            "source_id": null,
+            "status": "en",
+            "status_name": "vulnerable",
+            "user_id": 1772002
+          },
+          "current_synonymous_taxon_ids": null,
+          "default_photo": {
+            "attribution": "(c) Francisco Cubas Jiménez, all rights reserved, uploaded by Francisco Cubas Jiménez",
+            "attribution_name": "Francisco Cubas Jiménez",
+            "flags": [],
+            "id": 319964892,
+            "license_code": null,
+            "medium_url": "https://static.inaturalist.org/photos/319964892/medium.jpg",
+            "original_dimensions": {
+              "height": 1000,
+              "width": 1500
+            },
+            "square_url": "https://static.inaturalist.org/photos/319964892/square.jpg",
+            "url": "https://static.inaturalist.org/photos/319964892/square.jpg"
+          },
+          "extinct": false,
+          "flag_counts": {
+            "resolved": 3,
+            "unresolved": 2
+          },
+          "iconic_taxon_id": 47158,
+          "iconic_taxon_name": "Insecta",
+          "id": 235550,
+          "is_active": true,
+          "matched_term": "Danaus plexippus plexippus",
+          "name": "Danaus plexippus plexippus",
+          "observations_count": 19107,
+          "parent_id": 48662,
+          "preferred_common_name": "Migratory Monarch",
+          "provisional": false,
+          "rank": "subspecies",
+          "rank_level": 5,
+          "taxon_changes_count": 0,
+          "taxon_schemes_count": 3,
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Monarch_butterfly"
+        },
+        {
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47922,
+            61244,
+            134169,
+            522900,
+            48663,
+            48662,
+            932860
+          ],
+          "ancestry": "48460/1/47120/372739/47158/184884/47157/47224/47922/61244/134169/522900/48663/48662",
+          "atlas_id": 142963,
+          "complete_species_count": null,
+          "current_synonymous_taxon_ids": null,
+          "default_photo": {
+            "attribution": "(c) Lepidoptera Colombiana 🇨🇴, some rights reserved (CC BY-NC), uploaded by Lepidoptera Colombiana 🇨🇴",
+            "attribution_name": "Lepidoptera Colombiana 🇨🇴",
+            "flags": [],
+            "id": 86081050,
+            "license_code": "cc-by-nc",
+            "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/86081050/medium.jpeg",
+            "original_dimensions": {
+              "height": 1536,
+              "width": 2048
+            },
+            "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/86081050/square.jpeg",
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/86081050/square.jpeg"
+          },
+          "extinct": false,
+          "flag_counts": {
+            "resolved": 0,
+            "unresolved": 0
+          },
+          "iconic_taxon_id": 47158,
+          "iconic_taxon_name": "Insecta",
+          "id": 932860,
+          "is_active": true,
+          "matched_term": "Danaus plexippus nigrippus",
+          "name": "Danaus plexippus nigrippus",
+          "observations_count": 96,
+          "parent_id": 48662,
+          "preferred_common_name": "Southern Monarch",
+          "provisional": false,
+          "rank": "subspecies",
+          "rank_level": 5,
+          "taxon_changes_count": 0,
+          "taxon_schemes_count": 0,
+          "wikipedia_url": null
+        },
+        {
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47922,
+            61244,
+            134169,
+            522900,
+            48663,
+            48662,
+            873638
+          ],
+          "ancestry": "48460/1/47120/372739/47158/184884/47157/47224/47922/61244/134169/522900/48663/48662",
+          "atlas_id": 142962,
+          "complete_species_count": null,
+          "current_synonymous_taxon_ids": null,
+          "default_photo": {
+            "attribution": "(c) René Durocher, some rights reserved (CC BY-NC), uploaded by René Durocher",
+            "attribution_name": "René Durocher",
+            "flags": [],
+            "id": 426776314,
+            "license_code": "cc-by-nc",
+            "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426776314/medium.jpg",
+            "original_dimensions": {
+              "height": 800,
+              "width": 1200
+            },
+            "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426776314/square.jpg",
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426776314/square.jpg"
+          },
+          "extinct": false,
+          "flag_counts": {
+            "resolved": 0,
+            "unresolved": 0
+          },
+          "iconic_taxon_id": 47158,
+          "iconic_taxon_name": "Insecta",
+          "id": 873638,
+          "is_active": true,
+          "matched_term": "Danaus plexippus megalippe",
+          "name": "Danaus plexippus megalippe",
+          "observations_count": 89,
+          "parent_id": 48662,
+          "preferred_common_name": "Caribbean Monarch",
+          "provisional": false,
+          "rank": "subspecies",
+          "rank_level": 5,
+          "taxon_changes_count": 0,
+          "taxon_schemes_count": 1,
+          "wikipedia_url": null
+        },
+        {
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47922,
+            61244,
+            134169,
+            522900,
+            48663,
+            48662,
+            713466
+          ],
+          "ancestry": "48460/1/47120/372739/47158/184884/47157/47224/47922/61244/134169/522900/48663/48662",
+          "atlas_id": 142965,
+          "complete_species_count": null,
+          "current_synonymous_taxon_ids": null,
+          "default_photo": {
+            "attribution": "(c) Eric Torres, all rights reserved, uploaded by Eric Torres",
+            "attribution_name": "Eric Torres",
+            "flags": [],
+            "id": 18398499,
+            "license_code": null,
+            "medium_url": "https://static.inaturalist.org/photos/18398499/medium.jpg",
+            "original_dimensions": {
+              "height": 1538,
+              "width": 2048
+            },
+            "square_url": "https://static.inaturalist.org/photos/18398499/square.jpg",
+            "url": "https://static.inaturalist.org/photos/18398499/square.jpg"
+          },
+          "extinct": false,
+          "flag_counts": {
+            "resolved": 0,
+            "unresolved": 0
+          },
+          "iconic_taxon_id": 47158,
+          "iconic_taxon_name": "Insecta",
+          "id": 713466,
+          "is_active": true,
+          "matched_term": "Danaus plexippus portoricensis",
+          "name": "Danaus plexippus portoricensis",
+          "observations_count": 84,
+          "parent_id": 48662,
+          "preferred_common_name": "Puerto Rican Monarch",
+          "provisional": false,
+          "rank": "subspecies",
+          "rank_level": 5,
+          "taxon_changes_count": 0,
+          "taxon_schemes_count": 1,
+          "wikipedia_url": null
+        }
+      ],
+      "total_results": 7
+    }
+  }
+}
