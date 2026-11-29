@@ -189,7 +189,7 @@ claude mcp add keyless -- uvx --from git+https://github.com/sineframe/keyless-mc
 | `science` | arXiv paper search and metadata, Wikipedia search and summaries |
 | `dev` | npm and PyPI package lookups, OSV vulnerability search |
 | `geo` | Open-Meteo forecasts and geocoding, World Bank country data |
-| `news` | Hacker News top stories and items |
+| `news` | Hacker News top stories, items and full-history search |
 | `finance`, `reference`, `fun` | No adapters yet. The names are reserved and the [open issues](https://github.com/sineframe/keyless-mcp/labels/good%20first%20issue) add the first ones. |
 
 Until an adapter lands in one of those last three, selecting only that toolset serves no tools. An unknown name stops the server with a message listing the valid ones. Add `--list-tools` to any command to see what would be served.
@@ -206,8 +206,11 @@ Until an adapter lands in one of those last three, selecting only that toolset s
 | Open-Meteo | `open_meteo_forecast`, `open_meteo_geocode` | [Open-Meteo](https://open-meteo.com/en/docs) |
 | World Bank | `world_bank_country_search`, `world_bank_country_by_code` | [World Bank country API](https://datahelpdesk.worldbank.org/knowledgebase/articles/898590-country-api-queries) |
 | Hacker News | `hackernews_top_stories`, `hackernews_get_item` | [HN Firebase API](https://github.com/HackerNews/API) |
+| Hacker News Algolia | `hn_algolia_search`, `hn_algolia_front_page` | [HN Search API](https://hn.algolia.com/api) |
 
 [ADAPTERS.md](https://github.com/sineframe/keyless-mcp/blob/main/ADAPTERS.md) has the full descriptions and the per-adapter agent pass rates. It is generated from the code, so it stays current.
+
+Hacker News search results are provided by [Algolia](https://hn.algolia.com/api), with original authors and Hacker News discussion links. Search returns only the first page (1–30 hits), by relevance or newest first; front-page results use Algolia's ordering, not HN rank. Comment HTML is stripped and text capped at 1,500 characters. User-contributed content retains its original rights. The client uses a conservative 60 requests/minute within the documented 10,000/hour/IP limit.
 
 ## How it is tested
 

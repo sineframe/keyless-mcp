@@ -1,0 +1,52 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://hn.algolia.com/api/v1/search_by_date?attributesToHighlight=%5B%5D&attributesToRetrieve=objectID%2Ctitle%2Cstory_title%2Curl%2Cauthor%2Cpoints%2Cnum_comments%2Ccreated_at%2Cstory_id%2Ccomment_text&hitsPerPage=1&query=sqlite&tags=story",
+    "body": null
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json",
+    "body_format": "json",
+    "body": {
+      "exhaustive": {
+        "nbHits": true,
+        "typo": true
+      },
+      "exhaustiveNbHits": true,
+      "exhaustiveTypo": true,
+      "hits": [
+        {
+          "author": "satwikped_28",
+          "created_at": "2026-11-28T21:06:10Z",
+          "num_comments": 0,
+          "objectID": "50682032",
+          "points": 3,
+          "story_id": 50682032,
+          "title": "Show HN: Atlas, an open-source financial research terminal",
+          "url": "https://github.com/Satwik-P28/Atlas"
+        }
+      ],
+      "hitsPerPage": 1,
+      "nbHits": 4711,
+      "nbPages": 1000,
+      "page": 0,
+      "params": "query=sqlite&attributesToHighlight=%5B%5D&attributesToRetrieve=objectID%2Ctitle%2Cstory_title%2Curl%2Cauthor%2Cpoints%2Cnum_comments%2Ccreated_at%2Cstory_id%2Ccomment_text&hitsPerPage=1&tags=story&advancedSyntax=true&analyticsTags=backend",
+      "processingTimeMS": 6,
+      "processingTimingsMS": {
+        "_request": {
+          "queue": 37,
+          "roundTrip": 18
+        },
+        "fetch": {
+          "query": 1,
+          "scanning": 4,
+          "total": 6
+        },
+        "total": 6
+      },
+      "query": "sqlite",
+      "serverTimeMS": 44
+    }
+  }
+}
