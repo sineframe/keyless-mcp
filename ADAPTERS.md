@@ -6,7 +6,7 @@ Every adapter wraps a free public API that needs no key. Enable a group of them 
 `--toolsets` (or `KEYLESS_MCP_TOOLSETS`); the default is all. To add one, see
 [docs/adapter-contract.md](docs/adapter-contract.md).
 
-**15 adapters, 31 tools.**
+**16 adapters, 33 tools.**
 
 ## science
 
@@ -15,6 +15,7 @@ Research and reference: papers, encyclopedias.
 | Adapter | Tools | API docs | Author | Agent pass rate (codex) |
 |---|---|---|---|---|
 | **arXiv** (`arxiv`)<br>Search arXiv preprints and fetch paper metadata and abstracts (physics, maths, computer science, biology and more). | `arxiv_search`<br>`arxiv_get_paper` | [docs](https://info.arxiv.org/help/api/user-manual.html) | [sineframe](https://github.com/sineframe) | 2/2 |
+| **iNaturalist** (`inaturalist`)<br>Search biodiversity taxa and retrieve scientific names, common names, ranks, and observation counts from iNaturalist. | `inaturalist_search_taxa`<br>`inaturalist_get_taxon` | [docs](https://api.inaturalist.org/v1/docs/) | [k-hetherington](https://github.com/k-hetherington) | - |
 | **Wikipedia** (`wikipedia`)<br>Search Wikipedia articles and read an article's introductory summary in any language edition. | `wikipedia_search`<br>`wikipedia_get_summary` | [docs](https://api.wikimedia.org/wiki/Core_REST_API) | [sineframe](https://github.com/sineframe) | 1/1 |
 
 ## dev

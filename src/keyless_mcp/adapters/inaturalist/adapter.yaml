@@ -1,0 +1,8 @@
+name: inaturalist
+title: iNaturalist
+description: Search biodiversity taxa and retrieve scientific names, common names, ranks, and observation counts from iNaturalist.
+toolset: science
+base_url: https://api.inaturalist.org/v1
+docs_url: https://api.inaturalist.org/v1/docs/
+rate_limit_per_minute: 50
+author: k-hetherington
