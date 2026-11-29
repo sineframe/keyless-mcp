@@ -153,6 +153,26 @@ CASES = (
         "What are the top stories on Hacker News right now?",
         ("hackernews_top_stories",),
         lambda a: _in_range(a, "limit", 1, 30, default=10),
+        # Algolia's front-page tool says its order is not Hacker News rank, so for "top
+        # stories right now" it is the look-alike.
+        must_not_call=("hn_algolia_front_page",),
+    ),
+    Case(
+        "hn-algolia-search",
+        "Search all of Hacker News history for the most relevant stories about sqlite.",
+        ("hn_algolia_search",),
+        lambda a: "sqlite" in _text(a, "query") and not a.get("sort_by_date", False),
+    ),
+    Case(
+        "deps-dev-dependencies",
+        "Which packages does version 4.18.2 of the npm package express depend on, "
+        "including indirect dependencies?",
+        ("deps_dev_get_dependencies",),
+        lambda a: (
+            _text(a, "system") == "npm"
+            and _text(a, "name") == "express"
+            and _text(a, "version") == "4.18.2"
+        ),
     ),
     Case(
         "sunrise-sunset-times",
