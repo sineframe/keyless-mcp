@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.inaturalist.org/v1/taxa/999999999",
+    "body": null
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json",
+    "body_format": "json",
+    "body": {
+      "page": 1,
+      "per_page": 30,
+      "results": [],
+      "total_results": 0
+    }
+  }
+}
