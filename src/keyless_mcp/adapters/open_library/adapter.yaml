@@ -1,0 +1,8 @@
+name: open_library
+title: Open Library
+description: Search books by title or author, read work descriptions and subjects, and look up a specific edition by ISBN.
+toolset: reference
+base_url: https://openlibrary.org
+docs_url: https://openlibrary.org/developers/api
+rate_limit_per_minute: 60  # Default limit of one request per second.
+author: jeremyjpj0916

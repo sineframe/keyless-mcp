@@ -6,7 +6,7 @@ Every adapter wraps a free public API that needs no key. Enable a group of them 
 `--toolsets` (or `KEYLESS_MCP_TOOLSETS`); the default is all. To add one, see
 [docs/adapter-contract.md](docs/adapter-contract.md).
 
-**15 adapters, 31 tools.**
+**16 adapters, 34 tools.**
 
 ## science
 
@@ -62,6 +62,7 @@ Looking things up: books, holidays, words, entities, web archives.
 
 | Adapter | Tools | API docs | Author | Agent pass rate (codex) |
 |---|---|---|---|---|
+| **Open Library** (`open_library`)<br>Search books by title or author, read work descriptions and subjects, and look up a specific edition by ISBN. | `open_library_search_books`<br>`open_library_get_work`<br>`open_library_get_book_by_isbn` | [docs](https://openlibrary.org/developers/api) | [jeremyjpj0916](https://github.com/jeremyjpj0916) | - |
 | **Wikidata** (`wikidata`)<br>Search the Wikidata knowledge base for entities and read an entity's label, description and Wikipedia article link in any language. | `wikidata_search_entities`<br>`wikidata_get_entity` | [docs](https://www.wikidata.org/wiki/Wikidata:Data_access) | [adebowalep](https://github.com/adebowalep) | - |
 
 ## fun
