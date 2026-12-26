@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://openlibrary.org/works/OL0W.json",
+    "body": null
+  },
+  "response": {
+    "status": 404,
+    "content_type": "",
+    "body_format": "text",
+    "body": [
+      "{\"error\": \"notfound\", \"key\": \"/works/OL0W\"}"
+    ]
+  }
+}
